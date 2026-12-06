@@ -1,6 +1,25 @@
-# Rock Hold from Media
+# 3D Modeling and Printing Climbing Holds from Photos
 
-A Codex skill for turning photos of a rock climbing hold into a textured Blender model and a full-scale STL for 3D printing. A walkthrough video can supply extra views of the underside. A ruler, a reference card or a known distance on the rock provides the scale.
+**Rock Hold from Media** is a Codex skill for recreating a real climbing hold in Blender. It uses photogrammetry to reconstruct the rock from overlapping photos. A walkthrough video can add views beneath the lip. A ruler in the photos or a known distance on the rock sets the scale for the textured Blender model and the full-size STL for 3D printing.
+
+## From rock face to printable hold
+
+Follow the same ledge through the scan and two design iterations. The overhanging lip is the feature to watch as the surrounding rock is trimmed away.
+
+| Rock face | Textured 3D scan |
+| --- | --- |
+| ![Natural rock ledge with an undercut beneath the lip](docs/images/rock-face.jpg) | ![Photogrammetry scan of the ledge, with photo texture on the left and the triangle mesh on the right](docs/images/photogrammetry-scan.jpg) |
+| The source photo shows the rock surface the fingers touch. | The split view shows the photo texture on the left and the reconstructed mesh on the right. |
+
+| First Blender model | Rounded outline |
+| --- | --- |
+| ![First Blender model with straight sides and a flat mounting face](docs/images/first-blender-model.jpg) | ![Cropped climbing hold with rounded corners around the rock surface](docs/images/rounded-hold.jpg) |
+| The first crop gives the ledge a flat back and leaves square corners. | A tighter crop and rounded corners reduce the material around the gripping surface. |
+
+| Final model | Side profile |
+| --- | --- |
+| ![Final 3D-printable climbing hold with tapered sides and three recessed screw holes](docs/images/final-climbing-hold.jpg) | ![Side view showing the overhanging lip, the recess beneath it and the flat back](docs/images/final-hold-profile.jpg) |
+| The finished hold measures 138.4 × 97.5 × 33.2 mm. The three screw seats are recessed below the rock surface. | The taller side has a longer base so both ends meet the flat back at the same angle. The recess beneath the lip stays open. |
 
 ## Use the skill
 
