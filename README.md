@@ -16,6 +16,10 @@
 | --- | --- |
 | ![Finished hold with three countersunk screw holes](docs/images/final-climbing-hold.jpg) | ![Side view of the incut and flat back](docs/images/final-hold-profile.jpg) |
 
+| On the printer |
+| --- |
+| <img src="docs/images/printing-the-hold.jpg" alt="The A1 printing the base of the hold with three screw holes visible" width="480"> |
+
 ## Use the skill
 
 Copy [the rock-hold-from-media folder](skills/rock-hold-from-media) into your Codex skills directory. A typical per-user location is `~/.agents/skills/`. Keep the scripts and references together with `SKILL.md`.
