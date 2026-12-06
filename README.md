@@ -20,6 +20,10 @@
 | --- |
 | <img src="docs/images/printing-the-hold.jpg" alt="The A1 printing the base of the hold with three screw holes visible" width="480"> |
 
+| Infill | Printed hold |
+| --- | --- |
+| ![Open grid inside the hold as the A1 prints](docs/images/hold-infill.jpg) | ![Finished hold on the build plate with its rock texture and three screw holes](docs/images/printed-hold.jpg) |
+
 ## Use the skill
 
 Copy [the rock-hold-from-media folder](skills/rock-hold-from-media) into your Codex skills directory. A typical per-user location is `~/.agents/skills/`. Keep the scripts and references together with `SKILL.md`.
