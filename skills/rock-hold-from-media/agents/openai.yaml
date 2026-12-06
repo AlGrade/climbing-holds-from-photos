@@ -1,0 +1,4 @@
+interface:
+  display_name: "Rock Hold from Photos and Video"
+  short_description: "Turn rock photos and video into a printable Blender model"
+  default_prompt: "Use $rock-hold-from-media to turn my rock photos and video into a full-scale Blender model and printable STL."
